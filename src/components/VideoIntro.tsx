@@ -117,7 +117,7 @@ export function VideoIntro({ onComplete, onMusicStart, readyToTransition = true 
         <video 
           ref={videoRef}
           className="intro-video"
-          src="/intro.mp4"
+          src="/gemini_generated_video_bcac81c6.mp4"
           playsInline
           onEnded={handleVideoEnded}
         />

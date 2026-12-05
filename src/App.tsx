@@ -6,8 +6,9 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { InvitationContent } from './components/InvitationContent';
 import { Admin } from './components/Admin';
 import { INVITATION_IMAGE_URLS, preloadImages } from './utils/preloadImages';
+import { readDisplayNameFromLocation } from './utils/guestName';
 
-const isAdminRoute = () => window.location.pathname === '/admin';
+const isAdminRoute = () => window.location.pathname.replace(/\/+$/, '') === '/admin';
 
 export default function App() {
   const [showInvitation, setShowInvitation] = useState(false);
@@ -16,15 +17,13 @@ export default function App() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const params = new URLSearchParams(window.location.search);
-  const titleParam = params.get('title') || '';
-  const nameParam = params.get('name') || '';
   const eventParam = params.get('event') || 'both';
 
-  const fullInviteeName = `${titleParam} ${nameParam}`.trim();
+  const fullInviteeName = readDisplayNameFromLocation(window.location);
 
   let eventLabel = 'Our Wedding Celebration';
 
-  const weddingDate = new Date('2026-10-22T09:15:00');
+  const weddingDate = new Date('2027-02-04T10:27:00');
 
   useEffect(() => {
     if (isAdminRoute()) return;
@@ -39,7 +38,7 @@ export default function App() {
     const videoLink = document.createElement('link');
     videoLink.rel = 'preload';
     videoLink.as = 'video';
-    videoLink.href = '/intro.mp4';
+    videoLink.href = '/gemini_generated_video_bcac81c6.mp4';
     document.head.appendChild(videoLink);
 
     return () => {
@@ -124,7 +123,7 @@ export default function App() {
       </AnimatePresence>
       
       {/* Hidden video to force preload across all devices */}
-      <video src="/intro.mp4" preload="auto" muted playsInline style={{ display: 'none' }} />
+      <video src="/gemini_generated_video_bcac81c6.mp4" preload="auto" muted playsInline style={{ display: 'none' }} />
     </>
   );
 }

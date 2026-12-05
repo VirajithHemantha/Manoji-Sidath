@@ -48,8 +48,11 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-serif text-2xl sm:text-3xl text-stone-800 group-hover:text-brand-plum transition-colors duration-500">
-                    Date: October 22, 2026
+                    Thursday, February 4, 2027
                   </h4>
+                  <p className="text-stone-500/90 font-serif text-base sm:text-lg mt-1">
+                    10.00 AM – 5.00 PM
+                  </p>
                 </div>
               </div>
 
@@ -64,10 +67,10 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                   </h4>
                   <div className="space-y-1.5 text-stone-500/90 font-serif text-base sm:text-lg">
                     <p>
-                      <span className="font-semibold text-stone-700">Time:</span> 09.15 AM
+                      <span className="font-semibold text-stone-700">Time:</span> 10.27 AM
                     </p>
                     <p className="leading-relaxed">
-                      <span className="font-semibold text-stone-700">Venue:</span> Mahogany Ballroom,<br className="hidden sm:block" /> Cinnamon Grand
+                      <span className="font-semibold text-stone-700">Venue:</span> Lotus Ballroom,<br className="hidden sm:block" /> Asliya Golden Cassandra
                     </p>
                   </div>
                 </div>

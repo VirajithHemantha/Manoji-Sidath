@@ -2,14 +2,9 @@ import React from 'react';
 import { motion } from 'motion/react';
 
 const events = [
-  { time: '09:00', title: 'Guest Arrival', desc: 'Welcome and seating' },
-  { time: '09:15', title: 'Poruwa', desc: 'Traditional ceremony' },
-  { time: '10:30', title: 'Bar Opens', desc: 'Liquor served' },
-  { time: '12:00', title: 'Lunch', desc: 'Wedding feast' },
-  { time: '12:45', title: 'Dancing', desc: 'Join us on the dance floor' },
-  { time: '13:50', title: 'Cake Cutting', desc: 'Sweet celebrations' },
-  { time: '14:00', title: 'Band Playing', desc: 'Live music & jam session' },
-  { time: '15:30', title: 'Grand Exit', desc: 'Send off the newlyweds' },
+  { time: '10:00', title: 'Guest Arrival', desc: 'Welcome and seating' },
+  { time: '10:27', title: 'Poruwa', desc: 'Traditional ceremony' },
+  { time: '17:00', title: 'Grand Exit', desc: 'Celebration concludes' },
 ];
 
 export const Timeline = () => {

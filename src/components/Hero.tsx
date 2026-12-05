@@ -51,7 +51,7 @@ export const Hero: React.FC<HeroProps> = ({ event = 'both', inviteeName }) => {
         style={useParallax ? { y: y1, scale } : undefined}
       >
         <video
-          src="/intro.mp4"
+          src="/gemini_generated_video_bcac81c6.mp4"
           className="w-full h-full object-cover"
           style={{ objectPosition: 'center 20%' }}
           autoPlay

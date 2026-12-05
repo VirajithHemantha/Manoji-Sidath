@@ -450,9 +450,9 @@ export function EnvelopeOpening({
               </div>
 
               <h1 className="text-names">
-                Warsha
+                Manoji
                 <span className="text-ampersand">&</span>
-                Mennan
+                Sidath
               </h1>
 
               <div className="divider">
@@ -464,8 +464,9 @@ export function EnvelopeOpening({
               <div className="text-details">
                 Request the honour of your presence<br />
                 to celebrate their marriage at<br />
-                <span className="text-church">Mahogany Ballroom, Cinnamon Grand</span><br />
-                Colombo
+                <span className="text-church">Lotus Ballroom, Asliya Golden Cassandra</span><br />
+                Katupitiya Road, Dambokka<br />
+                Thursday, 4th February 2027
               </div>
             </div>
           </div>

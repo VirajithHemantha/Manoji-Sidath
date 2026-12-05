@@ -10,8 +10,8 @@ export function CountdownTimer() {
   }>({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
-    // July 22, 2026
-    const targetDate = new Date('2026-07-22T08:00:00').getTime();
+    // February 4, 2027 (Poruwa)
+    const targetDate = new Date('2027-02-04T10:27:00').getTime();
 
     const interval = setInterval(() => {
       const now = new Date().getTime();

@@ -1,4 +1,4 @@
-const SPREADSHEET_ID = '1IYsTHUnfOIHGcwQvoTcjOc5X2wKZJDIrqxqxXtpVpZY';
+const SPREADSHEET_ID = '1ogsPX6y6X76ZWtdtNM8Gasfyb-JPLSwMP6vWFUYb8Lw';
 
 function doPost(e) {
   try {
@@ -13,13 +13,13 @@ function doPost(e) {
     const sheet = getOrCreateSheet_(ss, sheetKey);
 
     if (sheetKey === 'RSVP') {
-      ensureHeaders_(sheet, ['Timestamp', 'Full Name', 'Guests', 'Event', 'Dietary Notes']);
+      ensureHeaders_(sheet, ['Timestamp', 'Full Name', 'Attendance', 'Guests', 'Message']);
       sheet.appendRow([
         new Date(),
         payload.fullName || '',
+        payload.attendance === 'no' ? 'Not Attending' : 'Attending',
         payload.guests || '',
-        payload.event || '',
-        payload.dietaryNotes || '',
+        payload.thoughts || payload.dietaryNotes || '',
       ]);
     } else {
       ensureHeaders_(sheet, ['Timestamp', 'Name', 'Event', 'Message']);

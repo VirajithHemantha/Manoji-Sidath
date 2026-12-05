@@ -10,11 +10,11 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
   const venues = [
     {
       id: 'ceremony',
-      name: "Cinnamon Grand",
-      city: "Colombo",
+      name: "Asliya Golden Cassandra",
+      city: "Lotus Ballroom · Katupitiya Road, Dambokka",
       quote: `"A beautiful and sacred place where we will unite."`,
-      liveLocationUrl: "https://maps.app.goo.gl/7wcd6uLHpY8HevN66?g_st=ic",
-      imageUrl: "https://cf.bstatic.com/xdata/images/hotel/max1024x768/543025919.jpg?k=fae14e26f4bbf1737e8d67a49cf188efe1699914cdbc808a59fdeccad1080eb3&o=",
+      liveLocationUrl: "https://www.google.com/maps/search/?api=1&query=Asliya+Golden+Cassandra+Dambokka",
+      mapEmbedUrl: "https://maps.google.com/maps?q=Asliya%20Golden%20Cassandra%2C%20Katupitiya%20Road%2C%20Dambokka&z=15&output=embed",
       label: "The Ceremony"
     }
   ];
@@ -102,10 +102,12 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
                   {/* Image Placeholder Masking for premium feel */}
                   <div className="absolute inset-0 bg-brand-lavender/10 mix-blend-multiply pointer-events-none z-20 group-hover/map:opacity-0 transition-opacity duration-1000" />
                   
-                  <img
-                    src={venue.imageUrl}
-                    alt={`${venue.name} Location`}
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-[2s] ease-in-out group-hover/map:scale-105"
+                  <iframe
+                    src={venue.mapEmbedUrl}
+                    title={`${venue.name} Location`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="absolute inset-0 w-full h-full border-0"
                   />
 
                   {/* Decorative Location Pin Overlay */}

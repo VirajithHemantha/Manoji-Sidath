@@ -20,7 +20,7 @@ export const RSVPForm: React.FC<RSVPFormProps> = ({ inviteeName = '', eventName 
     thoughts: '',
   });
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
-  const scriptUrl = "https://script.google.com/macros/s/AKfycbxyOLqbPCF84tUg299jIyA0GuebtYFra-3C-CXxzE851QIQkOs1RRrqBKyYqP6NCSO-/exec";
+  const scriptUrl = "https://script.google.com/macros/s/AKfycbx2nx4NmZ265ycL3SUTatqpEWQlfL5JsPinkzlWYMc4lrj4icOpYY9WQT9XGzmZdCCJ/exec";
 
   useEffect(() => {
     if (inviteeName) {
@@ -93,6 +93,12 @@ export const RSVPForm: React.FC<RSVPFormProps> = ({ inviteeName = '', eventName 
               ? `Dear ${inviteeName}, your presence at ${eventName} means the world to us. Please kindly let us know if you will be able to join our celebration.`
               : `Your presence means the world to us. Please kindly let us know if you will be able to join our celebration.`
             }
+          </p>
+
+          <p className="text-stone-500/90 font-serif text-base sm:text-lg leading-relaxed mb-6">
+            For inquiries, please contact<br />
+            <a href="tel:+94716534917" className="text-brand-plum hover:underline">Sidath – 071 653 4917</a><br />
+            <a href="tel:+94704637799" className="text-brand-plum hover:underline">Manoji – 070 463 7799</a>
           </p>
 
           <div className="w-12 h-[1px] bg-brand-lavender/50 mx-auto lg:mx-0" />
