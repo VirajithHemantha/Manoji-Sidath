@@ -63,6 +63,7 @@ export const Hero: React.FC<HeroProps> = ({ event = 'both', inviteeName }) => {
              setVideoEnded(true);
           }}
         />
+        <div className="absolute inset-0 lilac-video-tint pointer-events-none" aria-hidden="true" />
       </motion.div>
 
 

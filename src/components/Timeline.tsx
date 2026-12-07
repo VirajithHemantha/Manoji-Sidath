@@ -2,19 +2,19 @@ import React from 'react';
 import { motion } from 'motion/react';
 
 const events = [
-  { time: '10:00', title: 'Guest Arrival', desc: 'Welcome and seating' },
+  { time: '09:30', title: 'Guest Arrival', desc: 'Welcome and seating' },
   { time: '10:27', title: 'Poruwa', desc: 'Traditional ceremony' },
   { time: '17:00', title: 'Grand Exit', desc: 'Celebration concludes' },
 ];
 
 export const Timeline = () => {
   return (
-    <div className="bg-[#FDFBF7] pt-24 pb-48 sm:pt-32 sm:pb-64 relative overflow-hidden flex justify-center w-full">
+    <div className="bg-brand-blush pt-24 pb-48 sm:pt-32 sm:pb-64 relative overflow-hidden flex justify-center w-full">
       {/* Bottom left corner flower */}
       <img 
         src="/ChatGPT Image Sep 3, 2026, 03_34_18 AM - Copy.png" 
         alt="Floral Corner" 
-        className="absolute bottom-0 left-0 w-64 sm:w-96 opacity-90 mix-blend-multiply pointer-events-none z-0" 
+        className="absolute bottom-0 left-0 w-64 sm:w-96 opacity-90 mix-blend-multiply pointer-events-none z-0 lilac-glow" 
       />
 
       <div className="w-full max-w-2xl mx-auto px-6 relative z-10 flex flex-col items-center">
@@ -30,7 +30,7 @@ export const Timeline = () => {
           <img 
             src="/ChatGPT Image Sep 3, 2026, 03_34_18 AM.png" 
             alt="Floral Top" 
-            className="w-20 sm:w-24 h-auto opacity-90 mix-blend-multiply"
+            className="w-20 sm:w-24 h-auto opacity-90 mix-blend-multiply lilac-glow"
           />
         </motion.div>
 
@@ -70,7 +70,7 @@ export const Timeline = () => {
                   <div className="absolute top-2 left-1/2 -translate-x-1/2 w-[1px] h-[calc(100%+3rem)] bg-[#D4AF37]/40 group-hover:bg-[#D4AF37]/80 transition-colors duration-500" />
                 )}
                 {/* Dot */}
-                <div className="w-1.5 h-1.5 mt-2.5 rounded-full bg-[#B8860B] relative z-10 ring-[6px] ring-[#FDFBF7]" />
+                <div className="w-1.5 h-1.5 mt-2.5 rounded-full bg-[#B8860B] relative z-10 ring-[6px] ring-brand-blush" />
               </div>
 
               {/* Content */}

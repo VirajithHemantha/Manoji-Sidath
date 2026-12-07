@@ -90,7 +90,7 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
         <img 
           src="/ChatGPT Image Sep 3, 2026, 03_30_18 AM.png" 
           alt="Illustration" 
-          className="w-full h-auto mix-blend-multiply opacity-90"
+          className="w-full h-auto mix-blend-multiply opacity-90 lilac-glow"
         />
       </motion.div>
 

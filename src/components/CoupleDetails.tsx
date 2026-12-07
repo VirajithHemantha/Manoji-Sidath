@@ -40,7 +40,7 @@ export const CoupleDetails: React.FC = () => {
             <img 
               src="/ChatGPT Image Sep 3, 2026, 03_47_52 AM.png" 
               alt="Mobile Background" 
-              className="w-full max-w-md scale-125 sm:scale-150 h-auto object-contain mix-blend-multiply"
+              className="w-full max-w-md scale-125 sm:scale-150 h-auto object-contain mix-blend-multiply lilac-glow"
             />
           </div>
 

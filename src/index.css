@@ -2,11 +2,11 @@
 @import "tailwindcss";
 
 @theme {
-  /* White/Green/Orange Color Palette */
+  /* White / Gold / Light Purple palette */
   --color-brand-plum: #b89645;
-  --color-brand-lavender: #C1D5C0;
-  --color-brand-rose: #FDE6D5;
-  --color-brand-blush: #ffffff;
+  --color-brand-lavender: #D6C8EC;
+  --color-brand-rose: #F3EDFA;
+  --color-brand-blush: #F6F1FC;
 
   --font-serif: "Cormorant Garamond", serif;
   --font-display: "Great Vibes", cursive;
@@ -62,4 +62,15 @@ img {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-brand-plum);
+}
+/* Soft lilac halo around the gold floral artwork */
+.lilac-glow {
+  filter: drop-shadow(0 0 5px rgba(196, 170, 232, 0.75)) drop-shadow(0 0 14px rgba(196, 170, 232, 0.5));
+}
+
+/* Gentle lilac wash with a deeper lilac edge, laid over the intro video */
+.lilac-video-tint {
+  background:
+    radial-gradient(ellipse at center, rgba(201, 182, 232, 0) 40%, rgba(201, 182, 232, 0.45) 100%),
+    rgba(201, 182, 232, 0.1);
 }

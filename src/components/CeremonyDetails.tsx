@@ -51,7 +51,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                     Thursday, February 4, 2027
                   </h4>
                   <p className="text-stone-500/90 font-serif text-base sm:text-lg mt-1">
-                    10.00 AM – 5.00 PM
+                    9.30 AM – 5.00 PM
                   </p>
                 </div>
               </div>
